@@ -1,2 +1,0 @@
-modele,seuil,precision,rappel,f1,auc_roc,auc_pr,temps_entrainement_s
-regression_logistique,0.79,0.1204,0.3186,0.1748,0.7931,0.0956,

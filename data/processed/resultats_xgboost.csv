@@ -1,2 +1,0 @@
-modele,seuil,precision,rappel,f1,auc_roc,auc_pr,temps_entrainement_s
-xgboost,0.62,0.1416,0.2628,0.1841,0.8132,0.1059,9.2

@@ -1,9 +1,0 @@
-setup.py
-sepsis/__init__.py
-sepsis/config.py
-sepsis/data.py
-sepsis/utils.py
-sepsis.egg-info/PKG-INFO
-sepsis.egg-info/SOURCES.txt
-sepsis.egg-info/dependency_links.txt
-sepsis.egg-info/top_level.txt
