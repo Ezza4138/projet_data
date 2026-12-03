@@ -1,0 +1,2 @@
+modele,seuil,precision,rappel,f1,auc_roc,auc_pr,temps_entrainement_s
+gru_d,0.45,0.1549,0.3331,0.2114,0.8299,0.1365,754.9

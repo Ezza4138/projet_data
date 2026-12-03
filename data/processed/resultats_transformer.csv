@@ -1,0 +1,2 @@
+modele,seuil,precision,rappel,f1,auc_roc,auc_pr,temps_entrainement_s
+transformer,0.31,0.1386,0.3495,0.1985,0.8306,0.1146,2659.3
