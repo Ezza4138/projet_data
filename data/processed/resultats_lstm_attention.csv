@@ -1,2 +1,2 @@
 modele,seuil,precision,rappel,f1,auc_roc,auc_pr,temps_entrainement_s
-lstm_attention,0.37,0.1313,0.3293,0.1878,0.8304,0.1226,936.1
+lstm_attention,0.51,0.1133,0.2002,0.1447,0.7595,0.0742,755.3
